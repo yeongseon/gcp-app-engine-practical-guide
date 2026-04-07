@@ -1,0 +1,10 @@
+service: default
+runtime: java17
+entrypoint: java -jar target/app-engine-java-reference-0.0.1-SNAPSHOT.jar
+
+env_variables:
+    APP_ENV: production
+
+automatic_scaling:
+    min_instances: 0
+    max_instances: 5

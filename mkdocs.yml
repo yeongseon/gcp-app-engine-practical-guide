@@ -1,0 +1,232 @@
+site_name: GCP App Engine Practical Guide
+site_url: https://yeongseon.github.io/gcp-app-engine-practical-guide/
+site_description: Comprehensive guide for deploying and operating web applications on Google App Engine
+site_author: yeongseon
+
+repo_name: yeongseon/gcp-app-engine-practical-guide
+repo_url: https://github.com/yeongseon/gcp-app-engine-practical-guide
+
+theme:
+  name: material
+  language: en
+  favicon: assets/images/favicon.svg
+  logo: assets/images/favicon.svg
+  palette:
+    - scheme: default
+      primary: blue
+      accent: light blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: blue
+      accent: light blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+  icon:
+    repo: fontawesome/brands/github
+  custom_dir: docs
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/mermaid-zoom.js
+
+plugins:
+  - search
+  - minify:
+      minify_html: true
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.mark
+  - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - tables
+  - toc:
+      permalink: true
+
+validation:
+  nav:
+    omitted_files: ignore
+  links:
+    not_found: warn
+    anchors: warn
+    absolute_links: warn
+    unrecognized_links: warn
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/yeongseon/gcp-app-engine-practical-guide
+
+nav:
+  - Home: index.md
+  - Start Here:
+    - start-here/overview.md
+    - start-here/learning-paths.md
+    - start-here/repository-map.md
+  - Platform:
+    - platform/index.md
+    - platform/how-app-engine-works.md
+    - platform/standard-vs-flexible.md
+    - platform/request-lifecycle.md
+    - platform/scaling.md
+    - platform/networking.md
+    - platform/services-and-versions.md
+    - platform/resource-relationships.md
+    - platform/security-model.md
+  - Best Practices:
+    - best-practices/index.md
+    - best-practices/production-baseline.md
+    - best-practices/networking.md
+    - best-practices/security.md
+    - best-practices/deployment.md
+    - best-practices/scaling.md
+    - best-practices/reliability.md
+    - best-practices/common-anti-patterns.md
+  - Language Guides:
+    - language-guides/index.md
+    - Python:
+      - language-guides/python/index.md
+      - language-guides/python/python-runtime.md
+      - language-guides/python/01-local-run.md
+      - language-guides/python/02-first-deploy.md
+      - language-guides/python/03-configuration.md
+      - language-guides/python/04-logging-monitoring.md
+      - language-guides/python/05-infrastructure-as-code.md
+      - language-guides/python/06-ci-cd.md
+      - language-guides/python/07-custom-domain-ssl.md
+      - Recipes:
+        - language-guides/python/recipes/index.md
+        - language-guides/python/recipes/cloud-sql.md
+        - language-guides/python/recipes/cloud-storage.md
+        - language-guides/python/recipes/cloud-tasks.md
+        - language-guides/python/recipes/cloud-logging.md
+        - language-guides/python/recipes/firestore.md
+        - language-guides/python/recipes/memorystore-redis.md
+        - language-guides/python/recipes/pub-sub.md
+        - language-guides/python/recipes/secret-manager.md
+        - language-guides/python/recipes/vpc-connector.md
+        - language-guides/python/recipes/docker-flexible.md
+        - language-guides/python/recipes/cron-jobs.md
+        - language-guides/python/recipes/custom-domain.md
+        - language-guides/python/recipes/cloud-endpoints.md
+        - language-guides/python/recipes/identity-aware-proxy.md
+    - Node.js:
+      - language-guides/nodejs/index.md
+      - language-guides/nodejs/nodejs-runtime.md
+      - language-guides/nodejs/01-local-run.md
+      - language-guides/nodejs/02-first-deploy.md
+      - language-guides/nodejs/03-configuration.md
+      - language-guides/nodejs/04-logging-monitoring.md
+      - language-guides/nodejs/05-infrastructure-as-code.md
+      - language-guides/nodejs/06-ci-cd.md
+      - language-guides/nodejs/07-custom-domain-ssl.md
+      - Recipes:
+        - language-guides/nodejs/recipes/index.md
+        - language-guides/nodejs/recipes/cloud-sql.md
+        - language-guides/nodejs/recipes/cloud-storage.md
+        - language-guides/nodejs/recipes/cloud-tasks.md
+        - language-guides/nodejs/recipes/cloud-logging.md
+        - language-guides/nodejs/recipes/firestore.md
+        - language-guides/nodejs/recipes/memorystore-redis.md
+        - language-guides/nodejs/recipes/pub-sub.md
+        - language-guides/nodejs/recipes/secret-manager.md
+        - language-guides/nodejs/recipes/vpc-connector.md
+        - language-guides/nodejs/recipes/docker-flexible.md
+        - language-guides/nodejs/recipes/cron-jobs.md
+        - language-guides/nodejs/recipes/custom-domain.md
+        - language-guides/nodejs/recipes/cloud-endpoints.md
+        - language-guides/nodejs/recipes/identity-aware-proxy.md
+    - Java:
+      - language-guides/java/index.md
+      - language-guides/java/java-runtime.md
+      - language-guides/java/01-local-run.md
+      - language-guides/java/02-first-deploy.md
+      - language-guides/java/03-configuration.md
+      - language-guides/java/04-logging-monitoring.md
+      - language-guides/java/05-infrastructure-as-code.md
+      - language-guides/java/06-ci-cd.md
+      - language-guides/java/07-custom-domain-ssl.md
+      - Recipes:
+        - language-guides/java/recipes/index.md
+        - language-guides/java/recipes/cloud-sql.md
+        - language-guides/java/recipes/cloud-storage.md
+        - language-guides/java/recipes/cloud-tasks.md
+        - language-guides/java/recipes/cloud-logging.md
+        - language-guides/java/recipes/firestore.md
+        - language-guides/java/recipes/memorystore-redis.md
+        - language-guides/java/recipes/pub-sub.md
+        - language-guides/java/recipes/secret-manager.md
+        - language-guides/java/recipes/vpc-connector.md
+        - language-guides/java/recipes/docker-flexible.md
+    - .NET:
+      - language-guides/dotnet/index.md
+      - language-guides/dotnet/dotnet-runtime.md
+      - language-guides/dotnet/01-local-run.md
+      - language-guides/dotnet/02-first-deploy.md
+      - language-guides/dotnet/03-configuration.md
+      - language-guides/dotnet/04-logging-monitoring.md
+      - language-guides/dotnet/05-infrastructure-as-code.md
+      - language-guides/dotnet/06-ci-cd.md
+      - language-guides/dotnet/07-custom-domain-ssl.md
+      - Recipes:
+        - language-guides/dotnet/recipes/index.md
+        - language-guides/dotnet/recipes/cloud-sql.md
+        - language-guides/dotnet/recipes/cloud-storage.md
+        - language-guides/dotnet/recipes/cloud-tasks.md
+        - language-guides/dotnet/recipes/cloud-logging.md
+        - language-guides/dotnet/recipes/firestore.md
+        - language-guides/dotnet/recipes/memorystore-redis.md
+        - language-guides/dotnet/recipes/pub-sub.md
+        - language-guides/dotnet/recipes/secret-manager.md
+        - language-guides/dotnet/recipes/vpc-connector.md
+        - language-guides/dotnet/recipes/docker-flexible.md
+  - Operations:
+    - operations/index.md
+    - operations/traffic-splitting.md
+    - operations/version-management.md
+    - operations/scaling-configuration.md
+    - operations/monitoring.md
+    - operations/cost-optimization.md
+    - operations/environment-management.md
+    - operations/security-operations.md
+    - operations/updates-and-migration.md
+    - operations/cron-and-task-queues.md
+  - Troubleshooting:
+    - troubleshooting/index.md
+  - Reference:
+    - reference/index.md
+    - reference/gcloud-cli-cheatsheet.md
+    - reference/service-limits.md
+    - reference/environment-variables.md
+    - reference/troubleshooting.md
+    - reference/cloud-logging-queries.md
+    - reference/app-engine-diagnostics.md

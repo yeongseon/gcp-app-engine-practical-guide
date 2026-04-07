@@ -1,0 +1,10 @@
+service: default
+runtime: python312
+entrypoint: gunicorn --bind :$PORT main:app
+
+env_variables:
+    APP_ENV: production
+
+automatic_scaling:
+    min_instances: 0
+    max_instances: 5

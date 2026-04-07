@@ -1,0 +1,6 @@
+service: default
+runtime: custom
+env: flex
+
+env_variables:
+    APP_ENV: production

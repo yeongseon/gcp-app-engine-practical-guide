@@ -1,0 +1,17 @@
+{
+  "name": "app-engine-nodejs-reference",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal Express app for Google App Engine",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
